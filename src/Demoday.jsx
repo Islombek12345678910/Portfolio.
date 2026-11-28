@@ -49,7 +49,7 @@ Hamkorlik yoki savollar bo'lsa, men bilan bog'laning. <span style={{color: "#2ec
             <div className="vovo2"><GithubIcon size={70} /></div>
             <div className="vovo2"><Bootstrap size={70} /></div>
             <div className="vovo2"><Javascript size={70} /></div>
-            <div className="vovo2"><_React size={70} /></div>
+            <div className="vovo2"><ReactIcon size={70} /></div>
           </div>
             </div>
             
