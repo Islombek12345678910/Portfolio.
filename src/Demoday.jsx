@@ -8,7 +8,7 @@ import { Css3 } from "@dev.icons/react";
 import { NetlifyIcon } from "@dev.icons/react";
 import { Bootstrap } from "@dev.icons/react";
 import { Javascript } from "@dev.icons/react";
-import { ReactIcon } from "@dev.icons/react";
+import { _React as ReactIcon } from "@dev.icons/react";
 import { GithubIcon } from "@dev.icons/react";
 
 const Demoday = () => {
