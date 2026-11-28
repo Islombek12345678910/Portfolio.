@@ -1,5 +1,4 @@
 import React from 'react'
-import { Outlet } from 'react-router-dom'
 import { FaReact } from "react-icons/fa";
 import { FaGithub } from "react-icons/fa";
 import "bootstrap/dist/css/bootstrap.min.css";
