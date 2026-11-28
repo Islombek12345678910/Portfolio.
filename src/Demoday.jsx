@@ -8,7 +8,7 @@ import { Css3 } from "@dev.icons/react";
 import { NetlifyIcon } from "@dev.icons/react";
 import { Bootstrap } from "@dev.icons/react";
 import { Javascript } from "@dev.icons/react";
-import { _React } from "@dev.icons/react";
+import { ReactIcon } from "@dev.icons/react";
 import { GithubIcon } from "@dev.icons/react";
 
 const Demoday = () => {
@@ -61,7 +61,7 @@ Hamkorlik yoki savollar bo'lsa, men bilan bog'laning. <span style={{color: "#2ec
               <p>Bootstrap orqali turli xil saytlarni tezlik bilan yasay olish.</p>
             </div>
             <div className="vovo6">
-              <_React size={70} />
+              <ReactIcon size={70} />
               <p>React orqali professional web-sahifalar yarata olish.</p>
             </div>
             <div className="vovo6">
